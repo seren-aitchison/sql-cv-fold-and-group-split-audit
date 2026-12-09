@@ -1,0 +1,4 @@
+group_id,n_records,distinct_folds_assigned,audit_status
+GRP_A,2,1,CLEAN_GROUP_ISOLATION
+GRP_B,2,2,LEAKAGE_DETECTED
+GRP_C,1,1,CLEAN_GROUP_ISOLATION
